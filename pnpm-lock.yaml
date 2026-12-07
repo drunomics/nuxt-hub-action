@@ -4,14 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  npm-run-path@6.0.0:
-    hash: 39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2
-    path: patches/npm-run-path@6.0.0.patch
-  unicorn-magic:
-    hash: 2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101
-    path: patches/unicorn-magic.patch
-
 importers:
 
   .:
@@ -1186,8 +1178,8 @@ packages:
     resolution: {integrity: sha512-G8ura3S+3Z2G+mkgNRq8dqaFZAuxfsxpBB8OCTGRTCtp+l/v9nbFNmCUP1BZMts3G1142MsZfn6eeUKrr4PD1Q==}
     engines: {node: '>=18'}
 
-  ws@8.18.1:
-    resolution: {integrity: sha512-RKW2aJZMXeMxVpnZ6bck+RswznaxmzdULiBr6KY7XkTnW8uvt0iT9H5DkHUChXrc+uurzwa0rVI16n/Xzjdz1w==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1660,7 +1652,7 @@ snapshots:
       human-signals: 8.0.1
       is-plain-obj: 4.1.0
       is-stream: 4.0.1
-      npm-run-path: 6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2)
+      npm-run-path: 6.0.0
       pretty-ms: 9.2.0
       signal-exit: 4.1.0
       strip-final-newline: 4.0.0
@@ -1869,10 +1861,10 @@ snapshots:
     dependencies:
       path-key: 4.0.0
 
-  npm-run-path@6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2):
+  npm-run-path@6.0.0:
     dependencies:
       path-key: 4.0.0
-      unicorn-magic: 0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101)
+      unicorn-magic: 0.3.0
 
   nuxthub@0.9.1:
     dependencies:
@@ -1902,7 +1894,7 @@ snapshots:
       ufo: 1.6.1
       unstorage: 1.15.0
       update-notifier: 7.3.1
-      ws: 8.18.1
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -2201,7 +2193,7 @@ snapshots:
     dependencies:
       '@fastify/busboy': 2.1.1
 
-  unicorn-magic@0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101): {}
+  unicorn-magic@0.3.0: {}
 
   unstorage@1.15.0:
     dependencies:
@@ -2251,7 +2243,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.1.0
 
-  ws@8.18.1: {}
+  ws@8.23.1: {}
 
   xdg-basedir@5.1.0: {}
 
