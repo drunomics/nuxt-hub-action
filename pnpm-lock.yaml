@@ -4,14 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  npm-run-path@6.0.0:
-    hash: 39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2
-    path: patches/npm-run-path@6.0.0.patch
-  unicorn-magic:
-    hash: 2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101
-    path: patches/unicorn-magic.patch
-
 importers:
 
   .:
@@ -479,8 +471,8 @@ packages:
   cookie-es@1.2.2:
     resolution: {integrity: sha512-+W7VmiVINB+ywl1HGXJXmrqkOhpKrIiVZV6tQuV54ZyQC7MMuBt81Vc336GMLoHBq5hV/F9eXgt5Mnx0Rha5Fg==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crossws@0.3.4:
@@ -1586,7 +1578,7 @@ snapshots:
 
   cookie-es@1.2.2: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1641,7 +1633,7 @@ snapshots:
 
   execa@8.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 8.0.1
       human-signals: 5.0.0
       is-stream: 3.0.0
@@ -1654,13 +1646,13 @@ snapshots:
   execa@9.6.0:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       figures: 6.1.0
       get-stream: 9.0.1
       human-signals: 8.0.1
       is-plain-obj: 4.1.0
       is-stream: 4.0.1
-      npm-run-path: 6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2)
+      npm-run-path: 6.0.0
       pretty-ms: 9.2.0
       signal-exit: 4.1.0
       strip-final-newline: 4.0.0
@@ -1869,10 +1861,10 @@ snapshots:
     dependencies:
       path-key: 4.0.0
 
-  npm-run-path@6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2):
+  npm-run-path@6.0.0:
     dependencies:
       path-key: 4.0.0
-      unicorn-magic: 0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101)
+      unicorn-magic: 0.3.0
 
   nuxthub@0.9.1:
     dependencies:
@@ -2201,7 +2193,7 @@ snapshots:
     dependencies:
       '@fastify/busboy': 2.1.1
 
-  unicorn-magic@0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101): {}
+  unicorn-magic@0.3.0: {}
 
   unstorage@1.15.0:
     dependencies:
