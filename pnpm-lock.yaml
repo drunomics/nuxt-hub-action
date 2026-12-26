@@ -4,14 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  npm-run-path@6.0.0:
-    hash: 39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2
-    path: patches/npm-run-path@6.0.0.patch
-  unicorn-magic:
-    hash: 2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101
-    path: patches/unicorn-magic.patch
-
 importers:
 
   .:
@@ -540,6 +532,7 @@ packages:
   dts-resolver@2.1.1:
     resolution: {integrity: sha512-3BiGFhB6mj5Kv+W2vdJseQUYW+SKVzAFJL6YNP6ursbrwy1fXHRotfHi3xLNxe4wZl/K8qbAFeCDjZLjzqxxRw==}
     engines: {node: '>=20.18.0'}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -966,8 +959,8 @@ packages:
     resolution: {integrity: sha512-9by4Ij99JUr/MCFBUkDKLWK3G9HVXmabKz9U5MlIAIuvuzkiOicRYs8XJLxX+xahD+mLiiCYDqF9dKAgtzKP1A==}
     engines: {node: '>=18'}
 
-  semver@7.7.2:
-    resolution: {integrity: sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1660,7 +1653,7 @@ snapshots:
       human-signals: 8.0.1
       is-plain-obj: 4.1.0
       is-stream: 4.0.1
-      npm-run-path: 6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2)
+      npm-run-path: 6.0.0
       pretty-ms: 9.2.0
       signal-exit: 4.1.0
       strip-final-newline: 4.0.0
@@ -1869,10 +1862,10 @@ snapshots:
     dependencies:
       path-key: 4.0.0
 
-  npm-run-path@6.0.0(patch_hash=39bfa42e3b4a88466bc7320baa1200f1457c545b16566d6342f5ea6bf7ad57e2):
+  npm-run-path@6.0.0:
     dependencies:
       path-key: 4.0.0
-      unicorn-magic: 0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101)
+      unicorn-magic: 0.3.0
 
   nuxthub@0.9.1:
     dependencies:
@@ -1974,7 +1967,7 @@ snapshots:
       ky: 1.8.1
       registry-auth-token: 5.1.0
       registry-url: 6.0.1
-      semver: 7.7.2
+      semver: 7.8.6
 
   parse-ms@4.0.0: {}
 
@@ -2092,7 +2085,7 @@ snapshots:
 
   run-applescript@7.0.0: {}
 
-  semver@7.7.2: {}
+  semver@7.8.6: {}
 
   shebang-command@2.0.0:
     dependencies:
@@ -2162,7 +2155,7 @@ snapshots:
       hookable: 5.5.3
       rolldown: 1.0.0-beta.11-commit.f051675
       rolldown-plugin-dts: 0.13.8(rolldown@1.0.0-beta.11-commit.f051675)(typescript@5.8.3)
-      semver: 7.7.2
+      semver: 7.8.6
       tinyexec: 1.0.1
       tinyglobby: 0.2.14
       unconfig: 7.3.2
@@ -2201,7 +2194,7 @@ snapshots:
     dependencies:
       '@fastify/busboy': 2.1.1
 
-  unicorn-magic@0.3.0(patch_hash=2d4ffaaab79abc5da33d9aa2e4991b1db2e1d4308968af547983a24004f97101): {}
+  unicorn-magic@0.3.0: {}
 
   unstorage@1.15.0:
     dependencies:
@@ -2230,7 +2223,7 @@ snapshots:
       is-npm: 6.0.0
       latest-version: 9.0.0
       pupa: 3.1.0
-      semver: 7.7.2
+      semver: 7.8.6
       xdg-basedir: 5.1.0
 
   uqr@0.1.2: {}
